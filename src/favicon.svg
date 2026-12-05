@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="7" fill="#111"/>
-  <text x="16" y="16.5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="650" fill="#fafaf8" text-anchor="middle" dominant-baseline="central">BP</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><style>path{stroke:#111}circle{fill:#2a78d6}@media(prefers-color-scheme:dark){path{stroke:#eee}}</style><path d="M3 21 L9 13 L14 18 L20 9 L24 14" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="11" r="3.2"/></svg>
