@@ -1,13 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <!-- Background with Anthropic Book Cloth color -->
-  <rect width="100" height="100" fill="#CC785C" rx="18"/>
-  
-  <!-- BP in Ivory Light for contrast -->
-  <text x="50" y="50" 
-        font-family="system-ui, -apple-system, sans-serif" 
-        font-size="42" 
-        font-weight="700" 
-        fill="#FAFAF7" 
-        text-anchor="middle" 
-        dominant-baseline="central">BP</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#111"/>
+  <text x="16" y="16.5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="650" fill="#fafaf8" text-anchor="middle" dominant-baseline="central">BP</text>
 </svg>

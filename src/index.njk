@@ -1,76 +1,55 @@
 ---
 layout: base.njk
-title: Home
 ---
-
-<section class="hero">
-  <div class="container">
-    <h1 class="hero-title">Hi, I'm Baptiste 👋</h1>
-    <p class="hero-tagline">{{ site.tagline }}</p>
-    <p class="hero-description">
-      I specialize in designing, building, and deploying scalable AI solutions for enterprise use cases. 
-      From Generative AI and NLP to MLOps and cloud infrastructure, I help organizations turn complex 
-      data challenges into impactful results.
-    </p>
-    <div class="hero-cta">
-      <a href="{{ '/about/' | url }}" class="btn btn-primary"><span>Learn More About Me</span></a>
-      <a href="{{ '/projects/' | url }}" class="btn btn-secondary"><span>View My Work</span></a>
-    </div>
+<header class="intro">
+  <img class="avatar" src="assets/images/profile.jpg" alt="Baptiste Pugnaire" width="72" height="72">
+  <div>
+    <h1>{{ site.name }}</h1>
+    <p class="role">{{ site.role }} · {{ site.location }}</p>
   </div>
+</header>
+
+<p class="lede">I build machine-learning systems that end up in production: forecasting, recommenders, and lately small models that run anywhere.
+  Senior Data Scientist at Dataiku; before that, Decathlon.</p>
+
+<nav class="links" aria-label="Contact">
+  <a href="{{ site.github }}">GitHub</a>
+  <a href="{{ site.linkedin }}">LinkedIn</a>
+  <a href="{{ site.cv }}">CV</a>
+  <a href="mailto:{{ site.email }}">Email</a>
+</nav>
+
+<section>
+  <h2>Featured</h2>
+  <article class="feature">
+    <a class="shot" href="https://bpugnaire.github.io/tsfm-distillation/">
+      <img src="assets/images/tinycast.png" alt="A hand-drawn series and tinycast's forecast with its uncertainty bands" loading="lazy">
+    </a>
+    <h3><a href="https://bpugnaire.github.io/tsfm-distillation/">tinycast</a></h3>
+    <p>A 0.87M-parameter forecaster distilled from Mistral's Timestral-5M, small enough to run in your browser.
+      Fine-tuned, it beats its 6× larger teacher on 5 of 7 datasets published after every model's release.</p>
+    <p class="more"><a href="https://bpugnaire.github.io/tsfm-distillation/">Try it</a> <a href="https://github.com/bpugnaire/tsfm-distillation">Code</a></p>
+  </article>
 </section>
 
-<section class="featured-projects">
-  <div class="container">
-    <h2>Featured Projects</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <h3>Supply Chain Decathlon</h3>
-        <p>End-to-end supply chain optimization system for a major sports retailer, implementing demand forecasting and inventory management solutions.</p>
-        <div class="project-tags">
-          <span class="tag">Python</span>
-          <span class="tag">Machine Learning</span>
-          <span class="tag">Supply Chain</span>
-        </div>
-      </div>
-      <div class="project-card">
-        <h3>RAG Pipeline for IT Support</h3>
-        <p>Intelligent IT support system using Retrieval-Augmented Generation to provide accurate, context-aware technical assistance and documentation search.</p>
-        <div class="project-tags">
-          <span class="tag">LLM</span>
-          <span class="tag">RAG</span>
-          <span class="tag">NLP</span>
-        </div>
-      </div>
-    </div>
-    <a href="{{ '/projects/' | url }}" class="btn btn-link">View All Projects →</a>
-  </div>
+<section>
+  <h2>Work</h2>
+  <ul class="rows">
+    <li><span class="when">2026 –</span><span><b>Dataiku</b> · Senior Data Scientist</span></li>
+    <li><span class="when">2024 – 26</span><span><b>Decathlon</b> · Senior Data Scientist <span class="note">Assortment recommender for e-commerce warehouses: +10 pt order coverage, −15 pt unsold items.</span></span></li>
+    <li><span class="when">2020 – 24</span><span class="muted-row">Earlier roles: see the <a href="{{ site.cv }}">CV</a>.</span></li>
+  </ul>
 </section>
 
-<section class="recent-posts">
-  <div class="container">
-    <h2>Recent Posts</h2>
-    <div class="posts-list">
-      {% set postslist = collections.posts %}
-      {% for post in postslist.slice(0, 3) %}
-      <article class="post-card">
-        {% if post.data.coverImage %}
-        <div class="post-card-image">
-          <a href="{{ post.url | url }}">
-            <img src="{{ post.data.coverImage | url }}" alt="{{ post.data.title }}" />
-          </a>
-        </div>
-        {% endif %}
-        <div class="post-card-content">
-          <h3>
-            <a href="{{ post.url | url }}">{{ post.data.title }}</a>
-          </h3>
-          <time datetime="{{ post.date }}">{{ post.date | readableDate }}</time>
-          <p>{{ post.data.description or (post.templateContent | excerpt) }}</p>
-          <a href="{{ post.url | url }}" class="read-more">Read more →</a>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    <a href="{{ '/blog/' | url }}" class="btn btn-link">View All Posts →</a>
-  </div>
+<section>
+  <h2>Also built</h2>
+  <ul class="rows">
+    <li><span class="when">Tooling</span><span><a href="https://github.com/bpugnaire/dss-plugin-better-notebooks"><b>Better Notebooks</b></a> <span class="note">A Dataiku plugin for faster interactive development: a modern notebook workspace on top of the platform's own notebooks.</span></span></li>
+    <li><span class="when">RL</span><span><a href="https://github.com/jrogala/pokeRL"><b>PokeRL</b></a> <span class="note">Deep reinforcement learning (DreamerV3) on Pokémon, with a friend.</span></span></li>
+    <li><span class="when">Serving</span><span><a href="https://github.com/bpugnaire/benchmark-live-inference-server"><b>Live inference benchmark</b></a> <span class="note">A rate-limited model server and a load driver that finds its limit without melting it.</span></span></li>
+  </ul>
 </section>
+
+<footer>
+  <p>Off the clock: handball and rugby.</p>
+</footer>
